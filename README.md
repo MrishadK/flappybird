@@ -48,8 +48,3 @@ python flappy.py
 flappy.py
 README.md
 ```
-
----
-
-## 📄 License
-MIT License
